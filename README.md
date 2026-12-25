@@ -102,7 +102,7 @@ How does a URL become a Lead?
 
 1.  **Clone the Repo**:
     ```bash
-    git clone https://github.com/knapsack-team/knapsack.git
+    git clone https://github.com/thetanishgarg/knapsack-sales-intelligence.git
     ```
 
 2.  **Install Dependencies**:
@@ -126,4 +126,4 @@ How does a URL become a Lead?
 
 ---
 
-*© 2026 Team Knapsack. All Rights Reserved.*
+*© 2026 Team Knapsack.*
